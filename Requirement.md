@@ -9,3 +9,7 @@ Teachers from a school in India will show the app (and it's video content) to th
 ## Feature
 - User verification
 - Offline video access
+
+# Details
+- Video comes from Google Drive
+- Consider downloaded video as purchased item, no need to renew nor update
