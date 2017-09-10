@@ -14,15 +14,15 @@ This will needs to be available on Android.
 
 - Access code
 
-    Access code is a string with non-specific length. Each Access code is assiciate with 1 school.
+    Access code is a string with non-specific length. Each Access code is associate with 1 school.
 
 ## Features
 
 ### App needs to be able to run on low end devices
 
-The app needs to be able to be run on low end and/or old devices. Minimum SDK level should be 15 (Ice Cream Sandwitch 4.0.3) and target SDK level should be 26 (Oreo 8.0). However, since older versions of Android is getting less and less common, minimum SDK level can be negociate if really necessary. Also it should be "Android Go"-competible once it is available to the public.
+The app needs to be able to be run on low end and/or old devices. Minimum SDK level should be 15 (Ice Cream Sandwich 4.0.3) and target SDK level should be 26 (Oreo 8.0). However, since older versions of Android is getting less and less common, minimum SDK level can be negotiate if really necessary. Also it should be "Android Go"-compatible once it is available to the public.
 
-### Allow users with access code to access speific modules and it's content
+### Allow users with access code to access specific modules and it's content
 
 User is required to provide access code to access the content. They only need to enter access code when the code is not presented in the device (e.g. first install, app has been wiped, etc). Based on the access code, videos and their corresponding modules will be return accordingly.
 
@@ -36,7 +36,7 @@ User should be able to access downloaded videos without internet access. Videos 
 
 ## Other details
 
-- The UI needs to be available in English and Hindi, more languages can be added based on the expension of the project
+- The UI needs to be available in English and Hindi, more languages can be added based on the expansion of the project
 - The app needs to be able to be downloaded in Google Play Store
 - The app and the API needs to be open source, except for the host of the server and the contents
 - The app will be written in both Java and Kotlin on Android Studio
