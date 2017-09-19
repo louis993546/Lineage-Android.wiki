@@ -41,6 +41,7 @@ User should be able to access downloaded videos without internet access. Videos 
 - The app and the API needs to be open source, except for the host of the server and the contents
 - The app will be written in both Java and Kotlin on Android Studio
 - Analytics and crash reporting system are also required, and user should be able to opt-out from analytics.
+- Video files on Google Drive are in .mp4 format.
 
 ## Deadline
 
